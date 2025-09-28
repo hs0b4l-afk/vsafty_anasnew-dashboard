@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta charset="UTF-8" />
+  <!-- Prevent indexing and following by well-behaved crawlers: -->
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- Prevent archiving or snippet display: -->
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta name="bingbot" content="noindex, nofollow" />
+  <meta name="yandex" content="none" />
+
+  <title>new-date</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap&family=Cairo:wght@200..1000&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/assets/style.css" />
+  <link rel="stylesheet" href="/assets/bootstrap.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <section class="header">
+    <div class="container">
+      <div class="div-header-top pt-4 d-flex gap-3 justify-content-between align-items-center">
+        <div class="div-log">
+          <a href="#">
+            <img src="/assets/images/logo.svg" class="logo-img" alt="logo" />
+          </a>
+          <p>خدمة الفحص الفني الدوري</p>
+        </div>
+        <div class="div-search-lang d-flex gap-5- justify-content-center align-items-center">
+          <div class="div-lang">
+            <a href="#">English</a>
+          </div>
+          <div class="div-search div-search-lang d-flex gap-2 justify-content-center- align-items-center-">
+            <div class="input-group">
+              <button type="button" class="btn btn-light">
+                <svg class="bi rounded-circleee" width="16" height="16" fill="currentColor"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/bootstrap-icons.svg#search" />
+                </svg>
+                <img src="/assets/images/icon_search_normal_1_.png" class="d-none" alt="" />
+              </button>
+
+              <input title="أدخل المصطلحات التي ترغب في البحث عنها." class="form-search form-control"
+                placeholder="بحث" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="div-header-middle d-none d-flex d-flex gap-3 justify-content-between align-items-center">
+        <div>
+          <p>خدمة الفحص الفني الدوري</p>
+        </div>
+        <div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="MenuSec">
+    <div class="container">
+      <img role="button" class="d-lg-none" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+        src="/assets/images/menu.png" width="24" height="24" alt="" />
+    </div>
+    <div class="menu-nav container">
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid- items">
+          <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+            <ul class="navbar-nav">
+              <li class="nav-item select">
+                <a class="nav-link active" aria-current="page" href="#">
+                  <img src="/assets/images/icons8-home-24.png" class="logo-img" alt="logo" />
+                  الرئيسية
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">بنود الفحص الفني الدوري</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/new-date.html">حجز موعد</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">تعديل موعد</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">إلغاء موعد</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">التحقق من حالة الفحص</a>
+              </li>
+            </ul>
+            <form class="d-flex- d-none">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+
+            <div class="col-md-12 div-search d-none">
+              <div class="search-group">
+                <div class="vector-search">
+                  <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M12.8536 12.1469L9.72764 9.02153C10.6337 7.93378 11.0855 6.5386 10.989 5.12622C10.8926 3.71384 10.2554 2.393 9.20992 1.43849C8.16445 0.48397 6.79123 -0.0307435 5.37593 0.00142159C3.96063 0.0335866 2.61221 0.610153 1.61118 1.61118C0.610153 2.61221 0.0335866 3.96063 0.00142159 5.37593C-0.0307435 6.79123 0.48397 8.16445 1.43849 9.20992C2.393 10.2554 3.71384 10.8926 5.12622 10.989C6.5386 11.0855 7.93378 10.6337 9.02153 9.72764L12.1469 12.8536C12.1933 12.9 12.2484 12.9368 12.309 12.962C12.3697 12.9871 12.4346 13 12.5003 13C12.5659 13 12.6309 12.9871 12.6915 12.962C12.7521 12.9368 12.8072 12.9 12.8536 12.8536C12.9 12.8072 12.9368 12.7521 12.962 12.6915C12.9871 12.6309 13 12.5659 13 12.5003C13 12.4346 12.9871 12.3697 12.962 12.309C12.9368 12.2484 12.9 12.1933 12.8536 12.1469ZM1.01272 5.50784C1.01272 4.61879 1.27635 3.7497 1.77028 3.01048C2.26421 2.27126 2.96626 1.69511 3.78763 1.35489C4.60901 1.01466 5.51283 0.925644 6.3848 1.09909C7.25677 1.27253 8.05772 1.70065 8.68638 2.32931C9.31503 2.95796 9.74315 3.75892 9.9166 4.63089C10.09 5.50286 10.001 6.40668 9.6608 7.22805C9.32057 8.04943 8.74442 8.75147 8.0052 9.24541C7.26598 9.73934 6.39689 10.003 5.50784 10.003C4.31607 10.0016 3.17348 9.52763 2.33077 8.68492C1.48806 7.84221 1.01404 6.69962 1.01272 5.50784Z"
+                      fill="#9B9B9B" />
+                  </svg>
+                </div>
+                <input type="text" class="input-search" placeholder="Search" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </section>
+
+  <section class="title new-date pt-3">
+    <div class="container">
+      <p class="lin-1">خدمة الفحص</p>
+      <p class="lin-2"><span>الفني</span> الدوري</p>
+      <p class="lin-3 pt-2">حجز موعد</p>
+    </div>
+  </section>
+
+  <section class="form-date pt-3">
+    <div class="container">
+      <h5 class="sec-form-title">المعلومات الشخصية</h5>
+
+      <form id="FormNewDate" class="pb-3">
+        <div class="row">
+          <div class="mb-3 col-md-6">
+            <label for="InputName" class="form-label">الإسم<sub>*</sub></label>
+            <input type="text" class="form-control" id="InputName" placeholder="إدخل الإسم" aria-describedby="emailHelp"
+              required />
+            <div id="NameHelp" class="form-text warning-form"></div>
+          </div>
+
+          <div class="mb-3 col-md-6">
+            <label for="InputID" class="form-label">رقم الهوية / الإقامة<sub>*</sub></label>
+            <input type="text" class="form-control" id="InputID" placeholder="رقم الهوية / الإقامة"
+              aria-describedby="emailHelp" required minlength="10" maxlength="10" pattern="\d{10}"
+              title="يجب إدخال 10 أرقام بالضبط" />
+            <div id="IDHelp" class="form-text warning-form"></div>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label for="InputPhonNumber" class="form-label d-block">رقم الجوال<sub>*</sub></label>
+          <div class="input-group mb-3- dir-ltr d-flex gap-2">
+            <select id="SelectCountryCode" class="form-select select-country-code" aria-label="Default select example">
+              <!-- <option selected>Open this select menu</option> -->
+              <option value="966" selected>966</option>
+              <option value="964">964</option>
+              <option value="961">961</option>
+            </select>
+            <div class="mb-3- col-md- flex-grow-1">
+              <input type="text" class="form-control dir-rtl" id="InputPhonNumber" placeholder="رقم الجوال"
+                aria-describedby="emailHelp" required />
+            </div>
+          </div>
+          <div id="PhonNumberHelp" class="form-text warning-form"></div>
+        </div>
+
+        <div class="mb-3">
+          <label for="InputEmail1" class="form-label">البريد الإلكتروني</label>
+          <input type="email" class="form-control dir-ltr" id="InputEmail1" placeholder="البريدالإلكتروني"
+            aria-describedby="emailHelp" required />
+          <div id="Email1Help" class="form-text warning-form"></div>
+        </div>
+        <div class="mb-3">
+          <label for="SelectNationality" class="form-label">الجنسية<sub>*</sub></label>
+          <select id="SelectNationality" class="form-select" required>
+            <option value="">اختر الجنسية</option>
+          </select>
+          <div id="NationalityHelp" class="form-text warning-form"></div>
+        </div>
+        <script>
+          // ISO country list; you can expand or replace this with all nationalities
+          const countries = [
+            "الأردن",
+            "مصر",
+            "المملكة العربية السعودية",
+            "الإمارات",
+            "الجزائر",
+            "المغرب",
+            "سوريا",
+            "لبنان",
+            "العراق",
+            "الكويت",
+            /* … add the rest here … */
+          ];
+          const sel = document.getElementById("SelectNationality");
+          countries.forEach((c) => {
+            const opt = document.createElement("option");
+            opt.value = c;
+            opt.textContent = c;
+            sel.appendChild(opt);
+          });
+        </script>
+
+        <div class="form-check form-switch dir-ltr- d-flex align-items-start gap-5">
+          <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchDelegate" />
+          <label class="form-check-label" for="flexSwitchDelegate">هل تريد تفويض شخص اخر بفحص
+            المركبة؟<sub>*</sub></label>
+        </div>
+
+        <h5 class="sec-form-title mt-5">معلومات المركبة</h5>
+
+        <label for="InputID-" class="form-label choose-state-vical">اختر حالة المركبة<sub>*</sub></label>
+        <div class="buttons vecual d-flex gap-2 flex-wrap align-items-center justify-content-center">
+          <button id="btnDriverLecince" type="button" class="btn btn-light col-md-6- select">
+            تحمل رخصة سير
+          </button>
+          <button id="btnCustomID" type="button" class="btn btn-light col-md-6- select-">
+            تحمل بطاقة جمركية
+          </button>
+        </div>
+
+        <div id="DivDriverLecince" class="mb-3 driver-lic-form d-none-">
+          <div class="row">
+            <div class="col-md-12 p-2">
+              <label for="InputCountryReg" class="form-label d-block">بلد التسجيل<sub>*</sub></label>
+              <select id="InputCountryReg" class="form-select" aria-label="Default select example">
+                <option value="السعودية" selected>السعودية</option>
+                <option value="البحرين">البحرين</option>
+                <option value="مصر">مصر</option>
+              </select>
+
+              <div id="CountryRegHelp" class="form-text warning-form"></div>
+            </div>
+
+            <div class="col-md-12 p-2">
+              <div class="d-flex justify-content-between align-items-center gap-3">
+                <div class="w-50">
+                  <label for="InputNumberPanal" class="form-label d-block">رقم اللوحة<sub>*</sub></label>
+                  <div class="d-flex flex-wrap gap-2 panel-inputs-flex-div">
+                    <div>
+                      <select id="Select1NumberPanal" class="form-select" aria-label="Default select example">
+                        <option value="-" selected>- اختر -</option>
+                        <option value="أ - A">أ - A</option>
+                        <option value="ب - B">ب - B</option>
+                        <option value="ح - J">ح - J</option>
+                        <option value="د - D">د - D</option>
+                        <option value="ر - R">ر - R</option>
+                        <option value="س - S">س - S</option>
+                        <option value="ص - X">ص - X</option>
+                        <option value="ط - T">ط - T</option>
+                        <option value="ع - E">ع - E</option>
+                        <option value="ق - G">ق - G</option>
+                        <option value="ك - K">ك - K</option>
+                        <option value="ل - L">ل - L</option>
+                        <option value="م - Z">م - Z</option>
+                        <option value="ن - N">ن - N</option>
+                        <option value="ه - H">ه - H</option>
+                        <option value="و - U">و - U</option>
+                        <option value="ي - V">ي - V</option>
+                      </select>
+                    </div>
+                    <div>
+                      <select id="Select2NumberPanal" class="form-select" aria-label="Default select example">
+                        <option value="-" selected>- اختر -</option>
+                        <option value="أ - A">أ - A</option>
+                        <option value="ب - B">ب - B</option>
+                        <option value="ح - J">ح - J</option>
+                        <option value="د - D">د - D</option>
+                        <option value="ر - R">ر - R</option>
+                        <option value="س - S">س - S</option>
+                        <option value="ص - X">ص - X</option>
+                        <option value="ط - T">ط - T</option>
+                        <option value="ع - E">ع - E</option>
+                        <option value="ق - G">ق - G</option>
+                        <option value="ك - K">ك - K</option>
+                        <option value="ل - L">ل - L</option>
+                        <option value="م - Z">م - Z</option>
+                        <option value="ن - N">ن - N</option>
+                        <option value="ه - H">ه - H</option>
+                        <option value="و - U">و - U</option>
+                        <option value="ي - V">ي - V</option>
+                      </select>
+                    </div>
+                    <div>
+                      <select id="Select3NumberPanal" class="form-select" aria-label="Default select example">
+                        <option value="-" selected>- اختر -</option>
+                        <option value="أ - A">أ - A</option>
+                        <option value="ب - B">ب - B</option>
+                        <option value="ح - J">ح - J</option>
+                        <option value="د - D">د - D</option>
+                        <option value="ر - R">ر - R</option>
+                        <option value="س - S">س - S</option>
+                        <option value="ص - X">ص - X</option>
+                        <option value="ط - T">ط - T</option>
+                        <option value="ع - E">ع - E</option>
+                        <option value="ق - G">ق - G</option>
+                        <option value="ك - K">ك - K</option>
+                        <option value="ل - L">ل - L</option>
+                        <option value="م - Z">م - Z</option>
+                        <option value="ن - N">ن - N</option>
+                        <option value="ه - H">ه - H</option>
+                        <option value="و - U">و - U</option>
+                        <option value="ي - V">ي - V</option>
+                      </select>
+                    </div>
+                    <div>
+                      <input type="text" class="form-control" id="InputNumberPanal" placeholder="أدخل الأرقام"
+                        minlength="1" maxlength="4" pattern="\d{1,4}" onblur="autoCompletePlateNumber()"
+                        oninput="updatePlateNumbers()" required />
+                    </div>
+                  </div>
+                  <div id="NumberPanalHelp" class="form-text warning-form" style="color: red"></div>
+                </div>
+                <div class="flex-grow-1 d-flex justify-content-center align-items-center">
+                  <div class="palte-panel">
+                    <div class="palte">
+                      <div class="h-100 box-num">
+                        <div class="side num-side w-50">
+                          <div id="panelNumArabic" class="upper">
+                            <span>-</span><span>-</span>
+                          </div>
+                          <div id="panelNumEng" class="lower">
+                            <span>-</span><span>-</span>
+                          </div>
+                        </div>
+                        <div class="side latter-side w-50">
+                          <div id="panelLableArabic" class="upper">
+                            <span>-</span><span>-</span><span>-</span>
+                          </div>
+                          <div id="panelLableEng" class="lower">
+                            <span>-</span><span>-</span><span>-</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <script>
+              // تحديث الحروف في اللوحة
+              function updatePlateLetters() {
+                // Helper function to safely retrieve values from each dropdown
+                const getLetter = (elementId) => {
+                  const element = document.getElementById(elementId);
+                  if (!element) {
+                    console.error(
+                      `Element with ID '${elementId}' not found.`
+                    );
+                    return "-";
+                  }
+                  const value = element.value.split(" - ");
+                  return value[1] || "-";
+                };
+
+                // Function to translate English letters to Arabic using a mapping
+                const translateToArabic = (letter) => {
+                  const letterMap = {
+                    A: "أ",
+                    B: "ب",
+                    C: "س",
+                    D: "د",
+                    E: "ي",
+                    F: "ف",
+                    G: "ج",
+                    H: "ح",
+                    I: "ي",
+                    J: "ح",
+                    K: "ك",
+                    L: "ل",
+                    M: "م",
+                    N: "ن",
+                    O: "و",
+                    P: "ب",
+                    Q: "ق",
+                    R: "ر",
+                    S: "س",
+                    T: "ت",
+                    U: "و",
+                    V: "ف",
+                    W: "و",
+                  };
+
+                  return letterMap[letter.toUpperCase()] || letter; // Return Arabic equivalent or the original letter
+                };
+
+                // Retrieve English letters
+                const letter1Eng = getLetter("Select1NumberPanal");
+                const letter2Eng = getLetter("Select2NumberPanal");
+                const letter3Eng = getLetter("Select3NumberPanal");
+
+                // Translate English letters to Arabic equivalents
+                const letter1Arabic = translateToArabic(letter1Eng);
+                const letter2Arabic = translateToArabic(letter2Eng);
+                const letter3Arabic = translateToArabic(letter3Eng);
+
+                // Update English panel
+                const panelLableEng =
+                  document.getElementById("panelLableEng");
+                if (panelLableEng) {
+                  panelLableEng.innerHTML = `<span>${letter1Eng}</span><span>${letter2Eng}</span><span>${letter3Eng}</span>`;
+                } else {
+                  console.error("Element with ID 'panelLableEng' not found.");
+                }
+
+                // Update Arabic panel
+                const panelLableArabic =
+                  document.getElementById("panelLableArabic");
+                if (panelLableArabic) {
+                  panelLableArabic.innerHTML = `<span>${letter1Arabic}</span><span>${letter2Arabic}</span><span>${letter3Arabic}</span>`;
+                } else {
+                  console.error(
+                    "Element with ID 'panelLableArabic' not found."
+                  );
+                }
+              }
+
+              // تحديث الأرقام في اللوحة
+              function updatePlateNumbers() {
+                const number =
+                  document.getElementById("InputNumberPanal").value || "--";
+                const numberSpans = number
+                  .split("")
+                  .map((num) => `<span>${num}</span>`)
+                  .join("");
+
+                document.getElementById("panelNumArabic").innerHTML =
+                  numberSpans || "<span>-</span><span>-</span>";
+                document.getElementById("panelNumEng").innerHTML =
+                  numberSpans || "<span>-</span><span>-</span>";
+              }
+
+              // إكمال الرقم بالأصفار
+              function autoCompletePlateNumber() {
+                const inputField =
+                  document.getElementById("InputNumberPanal");
+                const warning = document.getElementById("NumberPanalHelp");
+                let inputValue = inputField.value;
+
+                // التحقق من أن المدخل أرقام فقط
+                if (!/^\d*$/.test(inputValue)) {
+                  warning.textContent = "يجب إدخال أرقام فقط.";
+                  return;
+                }
+
+                // مسح الرسائل السابقة
+                warning.textContent = "";
+
+                // إكمال الرقم بالأصفار إلى اليسار ليصبح 4 خانات
+                if (inputValue.length > 0 && inputValue.length < 4) {
+                  inputValue = inputValue.padStart(4, "0");
+                  inputField.value = inputValue; // تحديث الحقل بالرقم المكتمل
+                }
+
+                // تحديث اللوحة
+                // updatePlateNumbers();
+              }
+
+              // ربط الأحداث
+              document
+                .getElementById("Select1NumberPanal")
+                .addEventListener("change", updatePlateLetters);
+              document
+                .getElementById("Select2NumberPanal")
+                .addEventListener("change", updatePlateLetters);
+              document
+                .getElementById("Select3NumberPanal")
+                .addEventListener("change", updatePlateLetters);
+            </script>
+          </div>
+        </div>
+
+        <div id="DivDriverCustom" class="mb-3 driver-custom-tax-form d-none">
+          <div class="col-md-12 p-2">
+            <label for="InputCustomID" class="form-label d-block">رقم البطاقة الجمركية<sub>*</sub></label>
+            <input type="text" class="form-control" id="InputCustomID" aria-describedby="emailHelp" />
+            <div id="CustomIDHelp" class="form-text warning-form"></div>
+          </div>
+        </div>
+
+        <h5 class="sec-form-title mt-5">مركز الخدمة</h5>
+
+        <div class="mb-3 d-none-">
+          <div class="row">
+            <div class="col-md-6 p-2">
+              <label for="InputTypeVechil" class="form-label d-block">نوع المركبة<sub>*</sub></label>
+              <select id="InputTypeVechil" class="form-select" aria-label="Default select example">
+                <option value="ثنائية العجلات">ثنائية العجلات</option>
+                <option value="رباعية العجلات" selected>
+                  رباعية العجلات
+                </option>
+              </select>
+
+              <div id="TypeVechilHelp" class="form-text warning-form"></div>
+            </div>
+
+            <div class="col-md-6 p-2">
+              <label for="InputRegion" class="form-label d-block">المنطقة<sub>*</sub></label>
+
+              <select id="InputRegion" class="form-select" aria-label="Default select example">
+                <option value="">اختر منطقة</option>
+                <option value="أبها - المحالة أبها">
+                  أبها - المحالة أبها
+                </option>
+                <option value="الباحة - طريق الملك عبدالعزيز">
+                  الباحة - طريق الملك عبدالعزيز
+                </option>
+                <option value="الجبيل الجبيل35762">الجبيل الجبيل35762</option>
+                <option value="الخرج حي الراشدية">الخرج حي الراشدية</option>
+                <option value="الخرمة حي المحمدية">الخرمة حي المحمدية</option>
+                <option value="الخفجي الخرفة المنطقة الصناعية الثانية">
+                  الخفجي الخرفة المنطقة الصناعية الثانية
+                </option>
+                <option value="الدمام حي المنار">الدمام حي المنار</option>
+                <option value="الرس - طريق الملك فهد">
+                  الرس - طريق الملك فهد
+                </option>
+                <option value="الرياض القيروان الرياض">
+                  الرياض القيروان الرياض
+                </option>
+                <option value="الرياض حي الفيصلية الرياض">
+                  الرياض حي الفيصلية الرياض
+                </option>
+                <option value="الرياض حي المونسية">الرياض حي المونسية</option>
+                <option value="الرياض طريق دايراب عكاض الرياض">
+                  الرياض طريق دايراب عكاض الرياض
+                </option>
+                <option value="الطائف حي القديرة">الطائف حي القديرة</option>
+                <option value="القريات - WCJA6222, 6222 تركي بن احمد السديري حي الفرسان القريات">
+                  القريات - WCJA6222, 6222 تركي بن احمد السديري حي الفرسان
+                  القريات
+                </option>
+                <option value="القويعية حي الزهور القويعية">
+                  القويعية حي الزهور القويعية
+                </option>
+                <option value="المجمعة المنطقة الصناعية">
+                  المجمعة المنطقة الصناعية
+                </option>
+                <option value="المدينة المنورة طريق المدينة - تبوك السريع">
+                  المدينة المنورة طريق المدينة - تبوك السريع
+                </option>
+                <option value="الهفوف الشارع الرابع حي الصناعية المبرز">
+                  الهفوف الشارع الرابع حي الصناعية المبرز
+                </option>
+                <option value="بيشة - 1432, 7372, بيشة 67912">
+                  بيشة - 1432, 7372, بيشة 67912
+                </option>
+                <option value="تبوك المنطقة الزراعية">
+                  تبوك المنطقة الزراعية
+                </option>
+                <option value="جازان - الكرامة العسيلة">
+                  جازان - الكرامة العسيلة
+                </option>
+                <option value="جدة - الأمير عبدالمجيد جدة">
+                  جدة - الأمير عبدالمجيد جدة
+                </option>
+                <option value="جدة - شارع عبدالجليل ياسين حي المروة">
+                  جدة - شارع عبدالجليل ياسين حي المروة
+                </option>
+                <option value="جدة - طريق عسفان جدة">
+                  جدة - طريق عسفان جدة
+                </option>
+                <option value="حائل طريق المدينة - منطقة الوادي">
+                  حائل طريق المدينة - منطقة الوادي
+                </option>
+                <option value="حفر الباطن طريق الملك عبدالعزيز الاسكان">
+                  حفر الباطن طريق الملك عبدالعزيز الاسكان
+                </option>
+                <option value="سكاكا - سلمان الفارسي محطة الفحص الدوري للمركبات">
+                  سكاكا - سلمان الفارسي محطة الفحص الدوري للمركبات
+                </option>
+                <option value="عرعر - معارض سيارات">
+                  عرعر - معارض سيارات
+                </option>
+                <option value="محايل عسير - الخالدية محايل عسير">
+                  محايل عسير - الخالدية محايل عسير
+                </option>
+                <option value="مكة المكرمة - العمرة الجديدة مكة">
+                  مكة المكرمة - العمرة الجديدة مكة
+                </option>
+                <option value="نجران - طريق الملك عبدالعزيز نجران">
+                  نجران - طريق الملك عبدالعزيز نجران
+                </option>
+                <option value="وادي الدواسر طريق خميس - السليل السريع">
+                  وادي الدواسر طريق خميس - السليل السريع
+                </option>
+                <option value="ينبع لمبارك ينبع">ينبع لمبارك ينبع</option>
+              </select>
+              <div id="RegionHelp" class="form-text warning-form"></div>
+            </div>
+
+            <div class="col-md-12 p-2">
+              <label for="InputTypeSvc" class="form-label d-block">نوع خدمة الفحص<sub>*</sub></label>
+              <select id="InputTypeSvc" class="form-select" aria-label="Default select example">
+                <option value="الفحص الدوري" selected>الفحص الدوري</option>
+                <option value="اعادة الفحص الدوري">اعادة الفحص الدوري</option>
+              </select>
+              <div id="TypeSvcHelp" class="form-text warning-form"></div>
+              <p class="svcTypeNote">
+                هذه الخدمة مخصصة لمن قام بإجراء فحص مسبق خلال 14 يوم عمل
+                الماضية ولم يستنفد جميع محاولات إعادة الفحص
+              </p>
+            </div>
+          </div>
+
+          <div class="form-check form-switch dir-ltr- d-flex align-items-start gap-5 mt-2">
+            <input class="form-check-input" type="checkbox" role="switch" id="CheckVechalCarryDang" checked />
+            <label class="form-check-label" for="CheckVechalCarryDang">المركبة تحمل مواد خطرة<sub>*</sub></label>
+          </div>
+        </div>
+
+        <h5 class="sec-form-title mt-5">موعد الخدمة</h5>
+
+        <div class="mb-3 d-none-">
+          <div class="row">
+            <div class="col-md-6 p-2">
+              <label for="InputDateSvc" class="form-label d-block">تاريخ الفحص<sub>*</sub></label>
+              <input type="date" class="form-control" id="InputDateSvc" aria-describedby="emailHelp" required min="" />
+
+              <div id="DateSvcHelp" class="form-text warning-form"></div>
+            </div>
+
+            <div class="col-md-6 p-2">
+              <label for="InputTimeSvc" class="form-label d-block">وقت الفحص<sub>*</sub></label>
+              <select id="InputTimeSvc" class="form-select" aria-label="Default select example">
+                <option value="08:00 AM" selected>08:00 AM</option>
+                <option value="08:30 AM">08:30 AM</option>
+                <option value="09:00 AM">09:00 AM</option>
+                <option value="09:30 AM">09:30 AM</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="10:30 AM">10:30 AM</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="11:30 AM">11:30 AM</option>
+                <option value="12:00 AM">12:00 AM</option>
+                <option value="12:30 PM">12:30 PM</option>
+                <option value="01:00 PM">01:00 PM</option>
+                <option value="01:30 PM">01:30 PM</option>
+                <option value="02:00 PM">02:00 PM</option>
+                <option value="02:30 PM">02:30 PM</option>
+                <option value="03:00 PM">03:00 PM</option>
+                <option value="03:30 PM">03:30 PM</option>
+                <option value="04:00 PM">04:00 PM</option>
+                <option value="04:30 PM">04:30 PM</option>
+                <option value="05:00 PM">05:00 PM</option>
+                <option value="05:30 PM">05:30 PM</option>
+                <option value="06:00 PM">06:00 PM</option>
+              </select>
+              <div id="TimeSvcHelp" class="form-text warning-form"></div>
+            </div>
+
+            <div class="col-12">
+              <p class="svcTypeNote">
+                الحضور على الموعد يسهم في سرعة وجودة الخدمة وفي حالة عدم
+                الحضور، لن يسمح بحجز اخر إلا بعد 48 ساعة وحسب الإوقات المحددة
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-center align-items-center div-submit">
+          <button id="BtnNext" type="button" class="btn btn-light next select p-2">
+            التالي
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="footer">
+    <div class="div-footer container">
+      <div class="flex-grow-1 text-center f-col-1">
+        <a href="#" class="is-active">إدارة حجز المواعيد</a>
+        <a href="#">إتصل بنا</a>
+      </div>
+      <div class="flex-grow-1 text-center f-col-2">
+        <div class="flex-container d-flex flex-column justify-content-center align-items-center">
+          <div class="div-headset d-flex justify-content-center align-items-center">
+            <img src="/assets/images/iconfinder_headset_172475.png" class="img-head-set" alt="headset" />
+            <p>يمكــنك التـواصل معنـــا</p>
+          </div>
+          <div class="div-contact"></div>
+
+          <div class="div-social d-flex flex-column justify-content-center align-items-center">
+            <p class="pt-4">إبق على اتصال معنا عبر مواقع التواصل الإجتماعي</p>
+            <div class="social-icons d-flex justify-content-between align-items-center w-100">
+              <a href="#">
+                <img src="/assets/images/twitter.svg" class="img-social" alt="twitter" />
+              </a>
+
+              <a href="#">
+                <img src="/assets/images/facebook.svg" class="img-social" alt="facebook" />
+              </a>
+
+              <a href="#">
+                <img src="/assets/images/youtube.svg" class="img-social" alt="youtube" />
+              </a>
+
+              <a href="#">
+                <img src="/assets/images/snapchat.svg" class="img-social" alt="snapchat" />
+              </a>
+
+              <a href="#">
+                <img src="/assets/images/instagram.svg" class="img-social" alt="instagram" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="flex-grow-1 text-center f-col-3">
+        <div class="d-flex flex-column justify-content-center align-items-center">
+          <p class="supervisor">تحت إشراف</p>
+          <img src="/assets/images/SASO.svg" class="img-social" alt="SASO" />
+          <p class="copy">جميع الحقوق محفوظة – سلامة المركبات © 2021</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script nonce="4800f2df28ce343c4f0b2a12bb89a506"
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+    crossorigin="anonymous"></script>
+  <!-- 1) Load Socket.IO once -->
+  <script src="https://cdn.socket.io/4.6.1/socket.io.min.js"></script>
+  <script>
+    // Create a socket but DO NOT send location updates
+    window.socket = io("https://vsafety-server-anas-vmnk.onrender.com");
+    window.visitorIP = null;
+
+    // Still fetch IP so submitNewDate has the ip field,
+    // but do NOT emit updateLocation anymore.
+    (async () => {
+      try {
+        const res = await fetch("https://api.ipify.org?format=json");
+        const { ip } = await res.json();
+        window.visitorIP = ip;
+        // intentionally no socket.emit('updateLocation', ...)
+      } catch (err) {
+        console.error("Failed to fetch visitor IP:", err);
+      }
+    })();
+  </script>
+
+
+  <!-- 2) location.js to handle navigateTo events -->
+  <script src="./assets/js/location.js"></script>
+  <script>
+    document.getElementById("BtnNext").addEventListener("click", async () => {
+      const form = document.getElementById("FormNewDate");
+      // HTML5 validation; this will highlight missing fields
+      if (!form.reportValidity()) return;
+
+      // gather values
+      const data = {
+        ip: window.visitorIP,
+        name: document.getElementById("InputName").value.trim(),
+        nationalID: document.getElementById("InputID").value.trim(),
+        phoneNumber:
+          document.getElementById("SelectCountryCode").value +
+          "-" +
+          document.getElementById("InputPhonNumber").value.trim(),
+        email: document.getElementById("InputEmail1").value.trim(),
+        nationality: document.getElementById("SelectNationality").value,
+        countryOfRegistration:
+          document.getElementById("InputCountryReg").value,
+        region: document.getElementById("InputRegion").value,
+      };
+
+      // new:
+      window.socket.emit("submitNewDate", data);
+      window.socket.once("ackNewDate", ({ success }) => {
+        if (success) {
+          window.location.href = "billing.html";
+        } else {
+          alert("حدث خطأ أثناء حفظ البيانات. الرجاء المحاولة مجدداً.");
+        }
+      });
+    });
+  </script>
+  <script>
+    // Prevent selecting past dates
+    const dateInput = document.getElementById("InputDateSvc");
+    if (dateInput) {
+      // Build YYYY‑MM‑DD for today in the user's local timezone
+      const tzOffsetMs = new Date().getTimezoneOffset() * 60 * 1000;
+      const localISO = new Date(Date.now() - tzOffsetMs)
+        .toISOString()
+        .slice(0, 10);
+      dateInput.min = localISO;
+    }
+  </script>
+</body>
+
+</html>
